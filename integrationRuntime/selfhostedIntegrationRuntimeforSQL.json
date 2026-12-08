@@ -1,0 +1,6 @@
+{
+	"name": "selfhostedIntegrationRuntimeforSQL",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}

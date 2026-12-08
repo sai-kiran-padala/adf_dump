@@ -1,0 +1,16 @@
+{
+	"name": "adfdevlinkedin",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "801538df-6d36-4bfe-8e95-df739e0d28f4",
+		"tenantId": "d1adf00b-8a0c-4495-a60c-bb953435f780"
+	}
+}

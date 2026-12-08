@@ -1,0 +1,100 @@
+{
+	"name": "PL_CSV_To_Parquet_Param",
+	"properties": {
+		"activities": [
+			{
+				"name": "Copy_CSV_To_Parquet",
+				"type": "Copy",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"source": {
+						"type": "DelimitedTextSource",
+						"storeSettings": {
+							"type": "AzureBlobFSReadSettings",
+							"recursive": true,
+							"wildcardFileName": {
+								"value": "@pipeline().parameters.pFileName",
+								"type": "Expression"
+							},
+							"enablePartitionDiscovery": false
+						},
+						"formatSettings": {
+							"type": "DelimitedTextReadSettings"
+						}
+					},
+					"sink": {
+						"type": "ParquetSink",
+						"storeSettings": {
+							"type": "AzureBlobFSWriteSettings"
+						},
+						"formatSettings": {
+							"type": "ParquetWriteSettings"
+						}
+					},
+					"enableStaging": false,
+					"translator": {
+						"type": "TabularTranslator",
+						"typeConversion": true,
+						"typeConversionSettings": {
+							"allowDataTruncation": true,
+							"treatBooleanAsNumber": false
+						}
+					}
+				},
+				"inputs": [
+					{
+						"referenceName": "DS_Source_CSV_Param",
+						"type": "DatasetReference",
+						"parameters": {
+							"pFolderName": {
+								"value": "@pipeline().parameters.pSourceFolder",
+								"type": "Expression"
+							},
+							"pFileName": {
+								"value": "@pipeline().parameters.pFileName",
+								"type": "Expression"
+							}
+						}
+					}
+				],
+				"outputs": [
+					{
+						"referenceName": "DS_Sink_Parquet_Param",
+						"type": "DatasetReference",
+						"parameters": {
+							"pFolderName": {
+								"value": "@pipeline().parameters.pSinkFolder",
+								"type": "Expression"
+							}
+						}
+					}
+				]
+			}
+		],
+		"parameters": {
+			"pSourceFolder": {
+				"type": "string",
+				"defaultValue": "inputfiles"
+			},
+			"pSinkFolder": {
+				"type": "string",
+				"defaultValue": "csvrawfiles"
+			},
+			"pFileName": {
+				"type": "string",
+				"defaultValue": "*.csv"
+			}
+		},
+		"annotations": [],
+		"lastPublishTime": "2026-12-06T11:35:00Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

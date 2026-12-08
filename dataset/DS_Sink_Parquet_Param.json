@@ -1,0 +1,30 @@
+{
+	"name": "DS_Sink_Parquet_Param",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ADLS_PARQ",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"pFolderName": {
+				"type": "string",
+				"defaultValue": "csvrawfiles"
+			}
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": {
+					"value": "@dataset().pFolderName",
+					"type": "Expression"
+				},
+				"fileSystem": "outfiles"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
