@@ -1,0 +1,19 @@
+{
+	"name": "DS_ENT_TGR_SINK",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ENT_TGR_SINK",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileSystem": "triggeroutput"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	}
+}
