@@ -47,9 +47,13 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'LS_SQLSERVER_SINK'"
 		},
-		"DS_SQLSERVER_SOURCE_password": {
+		"LS_ENT_TGR_SRC_accountKey": {
 			"type": "secureString",
-			"metadata": "Secure string for 'password' of 'DS_SQLSERVER_SOURCE'"
+			"metadata": "Secure string for 'accountKey' of 'LS_ENT_TGR_SRC'"
+		},
+		"LS_ENT_TGR_SINK_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_ENT_TGR_SINK'"
 		},
 		"LS_ADLS_CSV_properties_typeProperties_url": {
 			"type": "string",
@@ -95,17 +99,13 @@
 			"type": "string",
 			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
 		},
-		"DS_SQLSERVER_SOURCE_properties_typeProperties_server": {
+		"LS_ENT_TGR_SRC_properties_typeProperties_url": {
 			"type": "string",
-			"defaultValue": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
+			"defaultValue": "https://sourcedevfolder.dfs.core.windows.net/"
 		},
-		"DS_SQLSERVER_SOURCE_properties_typeProperties_database": {
+		"LS_ENT_TGR_SINK_properties_typeProperties_url": {
 			"type": "string",
-			"defaultValue": "AdventureWorks2025"
-		},
-		"DS_SQLSERVER_SOURCE_properties_typeProperties_userName": {
-			"type": "string",
-			"defaultValue": "saiadf"
+			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
 		}
 	},
 	"variables": {
@@ -308,6 +308,40 @@
 			"dependsOn": []
 		},
 		{
+			"name": "[concat(parameters('factoryName'), '/LS_ENT_TGR_SRC')]",
+			"type": "Microsoft.DataFactory/factories/linkedServices",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"annotations": [],
+				"type": "AzureBlobFS",
+				"typeProperties": {
+					"url": "[parameters('LS_ENT_TGR_SRC_properties_typeProperties_url')]",
+					"accountKey": {
+						"type": "SecureString",
+						"value": "[parameters('LS_ENT_TGR_SRC_accountKey')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/LS_ENT_TGR_SINK')]",
+			"type": "Microsoft.DataFactory/factories/linkedServices",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"annotations": [],
+				"type": "AzureBlobFS",
+				"typeProperties": {
+					"url": "[parameters('LS_ENT_TGR_SINK_properties_typeProperties_url')]",
+					"accountKey": {
+						"type": "SecureString",
+						"value": "[parameters('LS_ENT_TGR_SINK_accountKey')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
 			"name": "[concat(parameters('factoryName'), '/DS_DELETE_ACT')]",
 			"type": "Microsoft.DataFactory/factories/datasets",
 			"apiVersion": "2018-06-01",
@@ -476,87 +510,6 @@
 			},
 			"dependsOn": [
 				"[concat(variables('factoryId'), '/linkedServices/LS_ADLS_PARQ')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/DS_Source_CSV_Param')]",
-			"type": "Microsoft.DataFactory/factories/datasets",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"linkedServiceName": {
-					"referenceName": "LS_ADLS_CSV",
-					"type": "LinkedServiceReference"
-				},
-				"parameters": {
-					"pFolderName": {
-						"type": "string",
-						"defaultValue": "inputfiles"
-					},
-					"pFileName": {
-						"type": "string",
-						"defaultValue": "*.csv"
-					}
-				},
-				"annotations": [],
-				"type": "DelimitedText",
-				"typeProperties": {
-					"location": {
-						"type": "AzureBlobFSLocation",
-						"fileName": {
-							"value": "@dataset().pFileName",
-							"type": "Expression"
-						},
-						"fileSystem": {
-							"value": "@dataset().pFolderName",
-							"type": "Expression"
-						}
-					},
-					"columnDelimiter": ",",
-					"escapeChar": "\\",
-					"firstRowAsHeader": true,
-					"quoteChar": "\""
-				},
-				"schema": [
-					{
-						"name": "SIC_Code",
-						"type": "String"
-					},
-					{
-						"name": "Description",
-						"type": "String"
-					}
-				]
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/LS_ADLS_CSV')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/DS_SQLSERVER_SOURCE')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "SqlServer",
-				"typeProperties": {
-					"server": "[parameters('DS_SQLSERVER_SOURCE_properties_typeProperties_server')]",
-					"database": "[parameters('DS_SQLSERVER_SOURCE_properties_typeProperties_database')]",
-					"encrypt": "optional",
-					"trustServerCertificate": false,
-					"authenticationType": "SQL",
-					"userName": "[parameters('DS_SQLSERVER_SOURCE_properties_typeProperties_userName')]",
-					"password": {
-						"type": "SecureString",
-						"value": "[parameters('DS_SQLSERVER_SOURCE_password')]"
-					}
-				},
-				"connectVia": {
-					"referenceName": "selfhostedIntegrationRuntimeforSQL",
-					"type": "IntegrationRuntimeReference"
-				}
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/integrationRuntimes/selfhostedIntegrationRuntimeforSQL')]"
 			]
 		}
 	]
