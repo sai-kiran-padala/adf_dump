@@ -17,6 +17,12 @@
 		"LS_DELETE_ACT_accountKey": {
 			"value": ""
 		},
+		"LS_ENT_TGR_SINK_accountKey": {
+			"value": ""
+		},
+		"LS_ENT_TGR_SRC_accountKey": {
+			"value": ""
+		},
 		"LS_GETMETADATA_PARQ_accountKey": {
 			"value": ""
 		},
@@ -44,12 +50,6 @@
 		"LS_STOREDPROCEDURE_password": {
 			"value": ""
 		},
-		"LS_ENT_TGR_SRC_accountKey": {
-			"value": ""
-		},
-		"LS_ENT_TGR_SINK_accountKey": {
-			"value": ""
-		},
 		"DS_SQLSERVER_SOURCE_properties_typeProperties_server": {
 			"value": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
 		},
@@ -67,6 +67,12 @@
 		},
 		"LS_DELETE_ACT_properties_typeProperties_url": {
 			"value": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_ENT_TGR_SINK_properties_typeProperties_url": {
+			"value": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_ENT_TGR_SRC_properties_typeProperties_url": {
+			"value": "https://sourcedevfolder.dfs.core.windows.net/"
 		},
 		"LS_GETMETADATA_PARQ_properties_typeProperties_url": {
 			"value": "https://sinkdevfolder.dfs.core.windows.net/"
@@ -109,12 +115,6 @@
 		},
 		"LS_STOREDPROCEDURE_properties_typeProperties_userName": {
 			"value": "saiadf"
-		},
-		"LS_ENT_TGR_SRC_properties_typeProperties_url": {
-			"value": "https://sourcedevfolder.dfs.core.windows.net/"
-		},
-		"LS_ENT_TGR_SINK_properties_typeProperties_url": {
-			"value": "https://sinkdevfolder.dfs.core.windows.net/"
 		},
 		"Event_TGR_properties_typeProperties_scope": {
 			"value": "/subscriptions/c60781d7-298b-4c0f-9dac-e9a80dbc10d6/resourceGroups/rg_dev_linkedin/providers/Microsoft.Storage/storageAccounts/sourcedevfolder"

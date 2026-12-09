@@ -23,6 +23,14 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'LS_DELETE_ACT'"
 		},
+		"LS_ENT_TGR_SINK_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_ENT_TGR_SINK'"
+		},
+		"LS_ENT_TGR_SRC_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_ENT_TGR_SRC'"
+		},
 		"LS_GETMETADATA_PARQ_accountKey": {
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'LS_GETMETADATA_PARQ'"
@@ -59,14 +67,6 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'LS_STOREDPROCEDURE'"
 		},
-		"LS_ENT_TGR_SRC_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_ENT_TGR_SRC'"
-		},
-		"LS_ENT_TGR_SINK_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_ENT_TGR_SINK'"
-		},
 		"DS_SQLSERVER_SOURCE_properties_typeProperties_server": {
 			"type": "string",
 			"defaultValue": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
@@ -90,6 +90,14 @@
 		"LS_DELETE_ACT_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_ENT_TGR_SINK_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_ENT_TGR_SRC_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sourcedevfolder.dfs.core.windows.net/"
 		},
 		"LS_GETMETADATA_PARQ_properties_typeProperties_url": {
 			"type": "string",
@@ -147,14 +155,6 @@
 			"type": "string",
 			"defaultValue": "saiadf"
 		},
-		"LS_ENT_TGR_SRC_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sourcedevfolder.dfs.core.windows.net/"
-		},
-		"LS_ENT_TGR_SINK_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
-		},
 		"Event_TGR_properties_typeProperties_scope": {
 			"type": "string",
 			"defaultValue": "/subscriptions/c60781d7-298b-4c0f-9dac-e9a80dbc10d6/resourceGroups/rg_dev_linkedin/providers/Microsoft.Storage/storageAccounts/sourcedevfolder"
@@ -195,6 +195,12 @@
 					"LS_DELETE_ACT_accountKey": {
 						"value": "[parameters('LS_DELETE_ACT_accountKey')]"
 					},
+					"LS_ENT_TGR_SINK_accountKey": {
+						"value": "[parameters('LS_ENT_TGR_SINK_accountKey')]"
+					},
+					"LS_ENT_TGR_SRC_accountKey": {
+						"value": "[parameters('LS_ENT_TGR_SRC_accountKey')]"
+					},
 					"LS_GETMETADATA_PARQ_accountKey": {
 						"value": "[parameters('LS_GETMETADATA_PARQ_accountKey')]"
 					},
@@ -216,12 +222,6 @@
 					"LS_SQLSERVER_SINK_accountKey": {
 						"value": "[parameters('LS_SQLSERVER_SINK_accountKey')]"
 					},
-					"LS_ENT_TGR_SRC_accountKey": {
-						"value": "[parameters('LS_ENT_TGR_SRC_accountKey')]"
-					},
-					"LS_ENT_TGR_SINK_accountKey": {
-						"value": "[parameters('LS_ENT_TGR_SINK_accountKey')]"
-					},
 					"LS_ADLS_CSV_properties_typeProperties_url": {
 						"value": "[parameters('LS_ADLS_CSV_properties_typeProperties_url')]"
 					},
@@ -230,6 +230,12 @@
 					},
 					"LS_DELETE_ACT_properties_typeProperties_url": {
 						"value": "[parameters('LS_DELETE_ACT_properties_typeProperties_url')]"
+					},
+					"LS_ENT_TGR_SINK_properties_typeProperties_url": {
+						"value": "[parameters('LS_ENT_TGR_SINK_properties_typeProperties_url')]"
+					},
+					"LS_ENT_TGR_SRC_properties_typeProperties_url": {
+						"value": "[parameters('LS_ENT_TGR_SRC_properties_typeProperties_url')]"
 					},
 					"LS_GETMETADATA_PARQ_properties_typeProperties_url": {
 						"value": "[parameters('LS_GETMETADATA_PARQ_properties_typeProperties_url')]"
@@ -254,12 +260,6 @@
 					},
 					"LS_SQLSERVER_SINK_properties_typeProperties_url": {
 						"value": "[parameters('LS_SQLSERVER_SINK_properties_typeProperties_url')]"
-					},
-					"LS_ENT_TGR_SRC_properties_typeProperties_url": {
-						"value": "[parameters('LS_ENT_TGR_SRC_properties_typeProperties_url')]"
-					},
-					"LS_ENT_TGR_SINK_properties_typeProperties_url": {
-						"value": "[parameters('LS_ENT_TGR_SINK_properties_typeProperties_url')]"
 					}
 				}
 			},
