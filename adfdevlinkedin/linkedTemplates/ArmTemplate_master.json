@@ -155,6 +155,10 @@
 			"type": "string",
 			"defaultValue": "saiadf"
 		},
+		"trigger1_properties_typeProperties_scope": {
+			"type": "string",
+			"defaultValue": "/subscriptions/c60781d7-298b-4c0f-9dac-e9a80dbc10d6/resourceGroups/rg_dev_linkedin/providers/Microsoft.Storage/storageAccounts/sourcedevfolder"
+		},
 		"containerUri": {
 			"type": "string",
 			"metadata": "URI to storage account containing linked ARM templates"
@@ -310,6 +314,9 @@
 					},
 					"LS_STOREDPROCEDURE_properties_typeProperties_userName": {
 						"value": "[parameters('LS_STOREDPROCEDURE_properties_typeProperties_userName')]"
+					},
+					"trigger1_properties_typeProperties_scope": {
+						"value": "[parameters('trigger1_properties_typeProperties_scope')]"
 					}
 				}
 			},

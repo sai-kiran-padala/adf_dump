@@ -154,6 +154,10 @@
 		"LS_STOREDPROCEDURE_properties_typeProperties_userName": {
 			"type": "string",
 			"defaultValue": "saiadf"
+		},
+		"trigger1_properties_typeProperties_scope": {
+			"type": "string",
+			"defaultValue": "/subscriptions/c60781d7-298b-4c0f-9dac-e9a80dbc10d6/resourceGroups/rg_dev_linkedin/providers/Microsoft.Storage/storageAccounts/sourcedevfolder"
 		}
 	},
 	"variables": {
@@ -1323,6 +1327,36 @@
 				"typeProperties": {}
 			},
 			"dependsOn": []
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/trigger1')]",
+			"type": "Microsoft.DataFactory/factories/triggers",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"annotations": [],
+				"runtimeState": "Stopped",
+				"pipelines": [
+					{
+						"pipelineReference": {
+							"referenceName": "PL_ENT_TGR",
+							"type": "PipelineReference"
+						},
+						"parameters": {}
+					}
+				],
+				"type": "BlobEventsTrigger",
+				"typeProperties": {
+					"blobPathBeginsWith": "/triggerinputcontainer/blobs/",
+					"ignoreEmptyBlobs": true,
+					"scope": "[parameters('trigger1_properties_typeProperties_scope')]",
+					"events": [
+						"Microsoft.Storage.BlobCreated"
+					]
+				}
+			},
+			"dependsOn": [
+				"[concat(variables('factoryId'), '/pipelines/PL_ENT_TGR')]"
+			]
 		}
 	]
 }
