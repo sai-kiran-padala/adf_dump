@@ -155,7 +155,7 @@
 			"type": "string",
 			"defaultValue": "saiadf"
 		},
-		"trigger1_properties_typeProperties_scope": {
+		"trigger2_properties_typeProperties_scope": {
 			"type": "string",
 			"defaultValue": "/subscriptions/c60781d7-298b-4c0f-9dac-e9a80dbc10d6/resourceGroups/rg_dev_linkedin/providers/Microsoft.Storage/storageAccounts/sourcedevfolder"
 		}
@@ -1329,7 +1329,7 @@
 			"dependsOn": []
 		},
 		{
-			"name": "[concat(parameters('factoryName'), '/trigger1')]",
+			"name": "[concat(parameters('factoryName'), '/trigger2')]",
 			"type": "Microsoft.DataFactory/factories/triggers",
 			"apiVersion": "2018-06-01",
 			"properties": {
@@ -1348,7 +1348,7 @@
 				"typeProperties": {
 					"blobPathBeginsWith": "/triggerinputcontainer/blobs/",
 					"ignoreEmptyBlobs": true,
-					"scope": "[parameters('trigger1_properties_typeProperties_scope')]",
+					"scope": "[parameters('trigger2_properties_typeProperties_scope')]",
 					"events": [
 						"Microsoft.Storage.BlobCreated"
 					]
