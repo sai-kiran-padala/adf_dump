@@ -2,7 +2,7 @@
 	"name": "SCH_TGR_CPY_ACT",
 	"properties": {
 		"annotations": [],
-		"runtimeState": "Started",
+		"runtimeState": "Stopped",
 		"pipelines": [
 			{
 				"pipelineReference": {
