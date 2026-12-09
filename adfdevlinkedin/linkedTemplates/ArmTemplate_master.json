@@ -1,0 +1,293 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "adfdevlinkedin"
+		},
+		"DS_SQLSERVER_SOURCE_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'DS_SQLSERVER_SOURCE'"
+		},
+		"LS_ADLS_CSV_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_ADLS_CSV'"
+		},
+		"LS_ADLS_PARQ_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_ADLS_PARQ'"
+		},
+		"LS_DELETE_ACT_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_DELETE_ACT'"
+		},
+		"LS_GETMETADATA_PARQ_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_GETMETADATA_PARQ'"
+		},
+		"LS_LKP_SOURCE_11_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_LKP_SOURCE_11'"
+		},
+		"LS_LKP_SQLSERVER_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_LKP_SQLSERVER'"
+		},
+		"LS_LKP_Source_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_LKP_Source'"
+		},
+		"LS_RESTAPI_SINK_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_RESTAPI_SINK'"
+		},
+		"LS_SCH_TGR_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_SCH_TGR'"
+		},
+		"LS_SCH_TGR_SINK_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_SCH_TGR_SINK'"
+		},
+		"LS_SQLSERVER_SINK_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_SQLSERVER_SINK'"
+		},
+		"LS_STOREDPROCEDURE_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_STOREDPROCEDURE'"
+		},
+		"DS_SQLSERVER_SOURCE_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
+		},
+		"DS_SQLSERVER_SOURCE_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "AdventureWorks2025"
+		},
+		"DS_SQLSERVER_SOURCE_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "saiadf"
+		},
+		"LS_ADLS_CSV_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sourcedevfolder.dfs.core.windows.net/"
+		},
+		"LS_ADLS_PARQ_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_DELETE_ACT_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_GETMETADATA_PARQ_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_LKP_SOURCE_11_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sourcedevfolder.dfs.core.windows.net/"
+		},
+		"LS_LKP_SQLSERVER_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
+		},
+		"LS_LKP_SQLSERVER_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "AdventureWorks2025"
+		},
+		"LS_LKP_SQLSERVER_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "saiadf"
+		},
+		"LS_LKP_Source_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_RESTAPI_SINK_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_RESTAPI_SOURCE_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://retoolapi.dev/5yDVOt/data"
+		},
+		"LS_SCH_TGR_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sourcedevfolder.dfs.core.windows.net/"
+		},
+		"LS_SCH_TGR_SINK_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_SQLSERVER_SINK_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_STOREDPROCEDURE_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
+		},
+		"LS_STOREDPROCEDURE_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "AdventureWorks2025"
+		},
+		"LS_STOREDPROCEDURE_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "saiadf"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "adfdevlinkedin_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"LS_ADLS_CSV_accountKey": {
+						"value": "[parameters('LS_ADLS_CSV_accountKey')]"
+					},
+					"LS_ADLS_PARQ_accountKey": {
+						"value": "[parameters('LS_ADLS_PARQ_accountKey')]"
+					},
+					"LS_DELETE_ACT_accountKey": {
+						"value": "[parameters('LS_DELETE_ACT_accountKey')]"
+					},
+					"LS_GETMETADATA_PARQ_accountKey": {
+						"value": "[parameters('LS_GETMETADATA_PARQ_accountKey')]"
+					},
+					"LS_LKP_SOURCE_11_accountKey": {
+						"value": "[parameters('LS_LKP_SOURCE_11_accountKey')]"
+					},
+					"LS_LKP_Source_accountKey": {
+						"value": "[parameters('LS_LKP_Source_accountKey')]"
+					},
+					"LS_RESTAPI_SINK_accountKey": {
+						"value": "[parameters('LS_RESTAPI_SINK_accountKey')]"
+					},
+					"LS_SCH_TGR_accountKey": {
+						"value": "[parameters('LS_SCH_TGR_accountKey')]"
+					},
+					"LS_SCH_TGR_SINK_accountKey": {
+						"value": "[parameters('LS_SCH_TGR_SINK_accountKey')]"
+					},
+					"LS_SQLSERVER_SINK_accountKey": {
+						"value": "[parameters('LS_SQLSERVER_SINK_accountKey')]"
+					},
+					"DS_SQLSERVER_SOURCE_password": {
+						"value": "[parameters('DS_SQLSERVER_SOURCE_password')]"
+					},
+					"LS_ADLS_CSV_properties_typeProperties_url": {
+						"value": "[parameters('LS_ADLS_CSV_properties_typeProperties_url')]"
+					},
+					"LS_ADLS_PARQ_properties_typeProperties_url": {
+						"value": "[parameters('LS_ADLS_PARQ_properties_typeProperties_url')]"
+					},
+					"LS_DELETE_ACT_properties_typeProperties_url": {
+						"value": "[parameters('LS_DELETE_ACT_properties_typeProperties_url')]"
+					},
+					"LS_GETMETADATA_PARQ_properties_typeProperties_url": {
+						"value": "[parameters('LS_GETMETADATA_PARQ_properties_typeProperties_url')]"
+					},
+					"LS_LKP_SOURCE_11_properties_typeProperties_url": {
+						"value": "[parameters('LS_LKP_SOURCE_11_properties_typeProperties_url')]"
+					},
+					"LS_LKP_Source_properties_typeProperties_url": {
+						"value": "[parameters('LS_LKP_Source_properties_typeProperties_url')]"
+					},
+					"LS_RESTAPI_SINK_properties_typeProperties_url": {
+						"value": "[parameters('LS_RESTAPI_SINK_properties_typeProperties_url')]"
+					},
+					"LS_RESTAPI_SOURCE_properties_typeProperties_url": {
+						"value": "[parameters('LS_RESTAPI_SOURCE_properties_typeProperties_url')]"
+					},
+					"LS_SCH_TGR_properties_typeProperties_url": {
+						"value": "[parameters('LS_SCH_TGR_properties_typeProperties_url')]"
+					},
+					"LS_SCH_TGR_SINK_properties_typeProperties_url": {
+						"value": "[parameters('LS_SCH_TGR_SINK_properties_typeProperties_url')]"
+					},
+					"LS_SQLSERVER_SINK_properties_typeProperties_url": {
+						"value": "[parameters('LS_SQLSERVER_SINK_properties_typeProperties_url')]"
+					},
+					"DS_SQLSERVER_SOURCE_properties_typeProperties_server": {
+						"value": "[parameters('DS_SQLSERVER_SOURCE_properties_typeProperties_server')]"
+					},
+					"DS_SQLSERVER_SOURCE_properties_typeProperties_database": {
+						"value": "[parameters('DS_SQLSERVER_SOURCE_properties_typeProperties_database')]"
+					},
+					"DS_SQLSERVER_SOURCE_properties_typeProperties_userName": {
+						"value": "[parameters('DS_SQLSERVER_SOURCE_properties_typeProperties_userName')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "adfdevlinkedin_ArmTemplate_1",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_1.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"LS_LKP_SQLSERVER_password": {
+						"value": "[parameters('LS_LKP_SQLSERVER_password')]"
+					},
+					"LS_STOREDPROCEDURE_password": {
+						"value": "[parameters('LS_STOREDPROCEDURE_password')]"
+					},
+					"LS_LKP_SQLSERVER_properties_typeProperties_server": {
+						"value": "[parameters('LS_LKP_SQLSERVER_properties_typeProperties_server')]"
+					},
+					"LS_LKP_SQLSERVER_properties_typeProperties_database": {
+						"value": "[parameters('LS_LKP_SQLSERVER_properties_typeProperties_database')]"
+					},
+					"LS_LKP_SQLSERVER_properties_typeProperties_userName": {
+						"value": "[parameters('LS_LKP_SQLSERVER_properties_typeProperties_userName')]"
+					},
+					"LS_STOREDPROCEDURE_properties_typeProperties_server": {
+						"value": "[parameters('LS_STOREDPROCEDURE_properties_typeProperties_server')]"
+					},
+					"LS_STOREDPROCEDURE_properties_typeProperties_database": {
+						"value": "[parameters('LS_STOREDPROCEDURE_properties_typeProperties_database')]"
+					},
+					"LS_STOREDPROCEDURE_properties_typeProperties_userName": {
+						"value": "[parameters('LS_STOREDPROCEDURE_properties_typeProperties_userName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'adfdevlinkedin_ArmTemplate_0')]"
+			]
+		}
+	]
+}

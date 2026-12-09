@@ -1,0 +1,108 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevlinkedin"
+		},
+		"DS_SQLSERVER_SOURCE_password": {
+			"value": ""
+		},
+		"LS_ADLS_CSV_accountKey": {
+			"value": ""
+		},
+		"LS_ADLS_PARQ_accountKey": {
+			"value": ""
+		},
+		"LS_DELETE_ACT_accountKey": {
+			"value": ""
+		},
+		"LS_GETMETADATA_PARQ_accountKey": {
+			"value": ""
+		},
+		"LS_LKP_SOURCE_11_accountKey": {
+			"value": ""
+		},
+		"LS_LKP_SQLSERVER_password": {
+			"value": ""
+		},
+		"LS_LKP_Source_accountKey": {
+			"value": ""
+		},
+		"LS_RESTAPI_SINK_accountKey": {
+			"value": ""
+		},
+		"LS_SCH_TGR_accountKey": {
+			"value": ""
+		},
+		"LS_SCH_TGR_SINK_accountKey": {
+			"value": ""
+		},
+		"LS_SQLSERVER_SINK_accountKey": {
+			"value": ""
+		},
+		"LS_STOREDPROCEDURE_password": {
+			"value": ""
+		},
+		"DS_SQLSERVER_SOURCE_properties_typeProperties_server": {
+			"value": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
+		},
+		"DS_SQLSERVER_SOURCE_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"DS_SQLSERVER_SOURCE_properties_typeProperties_userName": {
+			"value": "saiadf"
+		},
+		"LS_ADLS_CSV_properties_typeProperties_url": {
+			"value": "https://sourcedevfolder.dfs.core.windows.net/"
+		},
+		"LS_ADLS_PARQ_properties_typeProperties_url": {
+			"value": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_DELETE_ACT_properties_typeProperties_url": {
+			"value": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_GETMETADATA_PARQ_properties_typeProperties_url": {
+			"value": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_LKP_SOURCE_11_properties_typeProperties_url": {
+			"value": "https://sourcedevfolder.dfs.core.windows.net/"
+		},
+		"LS_LKP_SQLSERVER_properties_typeProperties_server": {
+			"value": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
+		},
+		"LS_LKP_SQLSERVER_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"LS_LKP_SQLSERVER_properties_typeProperties_userName": {
+			"value": "saiadf"
+		},
+		"LS_LKP_Source_properties_typeProperties_url": {
+			"value": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_RESTAPI_SINK_properties_typeProperties_url": {
+			"value": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_RESTAPI_SOURCE_properties_typeProperties_url": {
+			"value": "https://retoolapi.dev/5yDVOt/data"
+		},
+		"LS_SCH_TGR_properties_typeProperties_url": {
+			"value": "https://sourcedevfolder.dfs.core.windows.net/"
+		},
+		"LS_SCH_TGR_SINK_properties_typeProperties_url": {
+			"value": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_SQLSERVER_SINK_properties_typeProperties_url": {
+			"value": "https://sinkdevfolder.dfs.core.windows.net/"
+		},
+		"LS_STOREDPROCEDURE_properties_typeProperties_server": {
+			"value": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
+		},
+		"LS_STOREDPROCEDURE_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"LS_STOREDPROCEDURE_properties_typeProperties_userName": {
+			"value": "saiadf"
+		}
+	}
+}
