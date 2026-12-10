@@ -1,0 +1,21 @@
+{
+	"name": "LS_LKP_MAX_VAL",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "LAPTOP-V6NUBG6M\\SQLEXPRESS",
+			"database": "adfmigration",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "saiadf",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJmMDgxNDZiMi1kNWEwLTQxMmUtYTMyNS01OWYyN2YxZGVjOTEiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "selfhostedIntegrationRuntimeforSQL",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
