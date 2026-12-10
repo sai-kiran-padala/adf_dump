@@ -7,151 +7,59 @@
 			"metadata": "Data Factory name",
 			"defaultValue": "adfdevlinkedin"
 		},
-		"DS_SQLSERVER_SOURCE_password": {
+		"DS_SQL_ONPREM_password": {
 			"type": "secureString",
-			"metadata": "Secure string for 'password' of 'DS_SQLSERVER_SOURCE'"
+			"metadata": "Secure string for 'password' of 'DS_SQL_ONPREM'"
 		},
-		"LS_ADLS_CSV_accountKey": {
+		"DS_SQL_PARQ_SINK_accountKey": {
 			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_ADLS_CSV'"
+			"metadata": "Secure string for 'accountKey' of 'DS_SQL_PARQ_SINK'"
 		},
-		"LS_ADLS_PARQ_accountKey": {
+		"LS_LKP_MAX_VAL_password": {
 			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_ADLS_PARQ'"
+			"metadata": "Secure string for 'password' of 'LS_LKP_MAX_VAL'"
 		},
-		"LS_DELETE_ACT_accountKey": {
+		"LS_ONPrem_SQL_password": {
 			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_DELETE_ACT'"
+			"metadata": "Secure string for 'password' of 'LS_ONPrem_SQL'"
 		},
-		"LS_ENT_TGR_SINK_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_ENT_TGR_SINK'"
-		},
-		"LS_ENT_TGR_SRC_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_ENT_TGR_SRC'"
-		},
-		"LS_GETMETADATA_PARQ_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_GETMETADATA_PARQ'"
-		},
-		"LS_LKP_SOURCE_11_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_LKP_SOURCE_11'"
-		},
-		"LS_LKP_SQLSERVER_password": {
-			"type": "secureString",
-			"metadata": "Secure string for 'password' of 'LS_LKP_SQLSERVER'"
-		},
-		"LS_LKP_Source_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_LKP_Source'"
-		},
-		"LS_RESTAPI_SINK_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_RESTAPI_SINK'"
-		},
-		"LS_SCH_TGR_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_SCH_TGR'"
-		},
-		"LS_SCH_TGR_SINK_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_SCH_TGR_SINK'"
-		},
-		"LS_SQLSERVER_SINK_accountKey": {
-			"type": "secureString",
-			"metadata": "Secure string for 'accountKey' of 'LS_SQLSERVER_SINK'"
-		},
-		"LS_STOREDPROCEDURE_password": {
-			"type": "secureString",
-			"metadata": "Secure string for 'password' of 'LS_STOREDPROCEDURE'"
-		},
-		"DS_SQLSERVER_SOURCE_properties_typeProperties_server": {
+		"DS_SQL_ONPREM_properties_typeProperties_server": {
 			"type": "string",
 			"defaultValue": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
 		},
-		"DS_SQLSERVER_SOURCE_properties_typeProperties_database": {
+		"DS_SQL_ONPREM_properties_typeProperties_database": {
 			"type": "string",
-			"defaultValue": "AdventureWorks2025"
+			"defaultValue": "adfmigration"
 		},
-		"DS_SQLSERVER_SOURCE_properties_typeProperties_userName": {
+		"DS_SQL_ONPREM_properties_typeProperties_userName": {
 			"type": "string",
 			"defaultValue": "saiadf"
 		},
-		"LS_ADLS_CSV_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sourcedevfolder.dfs.core.windows.net/"
-		},
-		"LS_ADLS_PARQ_properties_typeProperties_url": {
+		"DS_SQL_PARQ_SINK_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
 		},
-		"LS_DELETE_ACT_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
-		},
-		"LS_ENT_TGR_SINK_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
-		},
-		"LS_ENT_TGR_SRC_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sourcedevfolder.dfs.core.windows.net/"
-		},
-		"LS_GETMETADATA_PARQ_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
-		},
-		"LS_LKP_SOURCE_11_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sourcedevfolder.dfs.core.windows.net/"
-		},
-		"LS_LKP_SQLSERVER_properties_typeProperties_server": {
+		"LS_LKP_MAX_VAL_properties_typeProperties_server": {
 			"type": "string",
 			"defaultValue": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
 		},
-		"LS_LKP_SQLSERVER_properties_typeProperties_database": {
+		"LS_LKP_MAX_VAL_properties_typeProperties_database": {
 			"type": "string",
-			"defaultValue": "AdventureWorks2025"
+			"defaultValue": "adfmigration"
 		},
-		"LS_LKP_SQLSERVER_properties_typeProperties_userName": {
+		"LS_LKP_MAX_VAL_properties_typeProperties_userName": {
 			"type": "string",
 			"defaultValue": "saiadf"
 		},
-		"LS_LKP_Source_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
-		},
-		"LS_RESTAPI_SINK_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
-		},
-		"LS_RESTAPI_SOURCE_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://retoolapi.dev/5yDVOt/data"
-		},
-		"LS_SCH_TGR_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sourcedevfolder.dfs.core.windows.net/"
-		},
-		"LS_SCH_TGR_SINK_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
-		},
-		"LS_SQLSERVER_SINK_properties_typeProperties_url": {
-			"type": "string",
-			"defaultValue": "https://sinkdevfolder.dfs.core.windows.net/"
-		},
-		"LS_STOREDPROCEDURE_properties_typeProperties_server": {
+		"LS_ONPrem_SQL_properties_typeProperties_server": {
 			"type": "string",
 			"defaultValue": "LAPTOP-V6NUBG6M\\SQLEXPRESS"
 		},
-		"LS_STOREDPROCEDURE_properties_typeProperties_database": {
+		"LS_ONPrem_SQL_properties_typeProperties_database": {
 			"type": "string",
-			"defaultValue": "AdventureWorks2025"
+			"defaultValue": "adfmigration"
 		},
-		"LS_STOREDPROCEDURE_properties_typeProperties_userName": {
+		"LS_ONPrem_SQL_properties_typeProperties_userName": {
 			"type": "string",
 			"defaultValue": "saiadf"
 		}
@@ -161,14 +69,14 @@
 	},
 	"resources": [
 		{
-			"name": "[concat(parameters('factoryName'), '/PL_CSV_To_Parquet_Param')]",
+			"name": "[concat(parameters('factoryName'), '/PL_CHILD_DATA_MIG')]",
 			"type": "Microsoft.DataFactory/factories/pipelines",
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"activities": [
 					{
-						"name": "Copy_CSV_To_Parquet",
-						"type": "Copy",
+						"name": "LKP_MAX_VAL",
+						"type": "Lookup",
 						"dependsOn": [],
 						"policy": {
 							"timeout": "0.12:00:00",
@@ -180,519 +88,189 @@
 						"userProperties": [],
 						"typeProperties": {
 							"source": {
-								"type": "DelimitedTextSource",
-								"storeSettings": {
-									"type": "AzureBlobFSReadSettings",
-									"recursive": true,
-									"wildcardFileName": {
-										"value": "@pipeline().parameters.pFileName",
-										"type": "Expression"
-									},
-									"enablePartitionDiscovery": false
-								},
-								"formatSettings": {
-									"type": "DelimitedTextReadSettings"
-								}
+								"type": "SqlServerSource",
+								"queryTimeout": "02:00:00",
+								"partitionOption": "None"
 							},
-							"sink": {
-								"type": "ParquetSink",
-								"storeSettings": {
-									"type": "AzureBlobFSWriteSettings"
-								},
-								"formatSettings": {
-									"type": "ParquetWriteSettings"
-								}
-							},
-							"enableStaging": false,
-							"translator": {
-								"type": "TabularTranslator",
-								"typeConversion": true,
-								"typeConversionSettings": {
-									"allowDataTruncation": true,
-									"treatBooleanAsNumber": false
-								}
-							}
-						},
-						"inputs": [
-							{
-								"referenceName": "DS_Source_CSV_Param",
+							"dataset": {
+								"referenceName": "DS_LKP_MAX_VAL",
 								"type": "DatasetReference",
 								"parameters": {
-									"pFolderName": {
-										"value": "@pipeline().parameters.pSourceFolder",
+									"schemaname": {
+										"value": "@pipeline().parameters.TableSchema",
 										"type": "Expression"
 									},
-									"pFileName": {
-										"value": "@pipeline().parameters.pFileName",
+									"tablename": {
+										"value": "@pipeline().parameters.TableName",
 										"type": "Expression"
 									}
 								}
+							},
+							"firstRowOnly": false
+						}
+					},
+					{
+						"name": "IF_NEW_RECORD_EXISTS",
+						"type": "IfCondition",
+						"dependsOn": [
+							{
+								"activity": "LKP_MAX_VAL",
+								"dependencyConditions": [
+									"Succeeded"
+								]
 							}
 						],
-						"outputs": [
-							{
-								"referenceName": "DS_Sink_Parquet_Param",
-								"type": "DatasetReference",
-								"parameters": {
-									"pFolderName": {
-										"value": "@pipeline().parameters.pSinkFolder",
-										"type": "Expression"
-									}
-								}
-							}
-						]
-					}
-				],
-				"policy": {
-					"elapsedTimeMetric": {}
-				},
-				"parameters": {
-					"pSourceFolder": {
-						"type": "string",
-						"defaultValue": "inputfiles"
-					},
-					"pSinkFolder": {
-						"type": "string",
-						"defaultValue": "csvrawfiles"
-					},
-					"pFileName": {
-						"type": "string",
-						"defaultValue": "*.csv"
-					}
-				},
-				"annotations": [],
-				"lastPublishTime": "2026-12-06T11:35:00Z"
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/datasets/DS_Source_CSV_Param')]",
-				"[concat(variables('factoryId'), '/datasets/DS_Sink_Parquet_Param')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/PL_DELETE_ACTVITY')]",
-			"type": "Microsoft.DataFactory/factories/pipelines",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"activities": [
-					{
-						"name": "Delete1",
-						"type": "Delete",
-						"dependsOn": [],
-						"policy": {
-							"timeout": "0.12:00:00",
-							"retry": 0,
-							"retryIntervalInSeconds": 30,
-							"secureOutput": false,
-							"secureInput": false
-						},
 						"userProperties": [],
 						"typeProperties": {
-							"dataset": {
-								"referenceName": "DS_DELETE_ACT",
-								"type": "DatasetReference",
-								"parameters": {}
+							"expression": {
+								"value": "@or(equals(pipeline().parameters.LastLoadValue, null), greater(int(activity('LKP_MAX_VAL').output.firstRow.MaxValue), int(pipeline().parameters.LastLoadValue)))",
+								"type": "Expression"
 							},
-							"enableLogging": false,
-							"storeSettings": {
-								"type": "AzureBlobFSReadSettings",
-								"recursive": true,
-								"enablePartitionDiscovery": false
-							}
+							"ifTrueActivities": [
+								{
+									"name": "CPY_FULL_LOAD_TABLES",
+									"type": "Copy",
+									"dependsOn": [],
+									"policy": {
+										"timeout": "0.12:00:00",
+										"retry": 0,
+										"retryIntervalInSeconds": 30,
+										"secureOutput": false,
+										"secureInput": false
+									},
+									"userProperties": [],
+									"typeProperties": {
+										"source": {
+											"type": "SqlServerSource",
+											"sqlReaderQuery": {
+												"value": "@concat(\n    'SELECT * FROM ',\n    pipeline().parameters.TableSchema, '.', pipeline().parameters.TableName,\n    if(\n        equals(pipeline().parameters.LastLoadValue, null),\n        '', \n        concat(\n            ' WHERE ', pipeline().parameters.WatermarkColumn,\n            ' > ''', pipeline().parameters.LastLoadValue, ''''\n        )\n    )\n)\n",
+												"type": "Expression"
+											},
+											"queryTimeout": "02:00:00",
+											"partitionOption": "None"
+										},
+										"sink": {
+											"type": "ParquetSink",
+											"storeSettings": {
+												"type": "AzureBlobFSWriteSettings"
+											},
+											"formatSettings": {
+												"type": "ParquetWriteSettings"
+											}
+										},
+										"enableStaging": false,
+										"translator": {
+											"type": "TabularTranslator",
+											"typeConversion": true,
+											"typeConversionSettings": {
+												"allowDataTruncation": true,
+												"treatBooleanAsNumber": false
+											}
+										}
+									},
+									"inputs": [
+										{
+											"referenceName": "DS_LKP_MAX_VAL",
+											"type": "DatasetReference",
+											"parameters": {
+												"schemaname": {
+													"value": "@pipeline().parameters.TableSchema",
+													"type": "Expression"
+												},
+												"tablename": {
+													"value": "@pipeline().parameters.TableName",
+													"type": "Expression"
+												}
+											}
+										}
+									],
+									"outputs": [
+										{
+											"referenceName": "DS_SQL_PARQ_SINK",
+											"type": "DatasetReference",
+											"parameters": {
+												"Table_name": {
+													"value": "@pipeline().parameters.TableName",
+													"type": "Expression"
+												}
+											}
+										}
+									]
+								},
+								{
+									"name": "EXE_UPD_WATERMRK_PL",
+									"type": "ExecutePipeline",
+									"dependsOn": [
+										{
+											"activity": "CPY_FULL_LOAD_TABLES",
+											"dependencyConditions": [
+												"Succeeded"
+											]
+										}
+									],
+									"policy": {
+										"secureInput": false
+									},
+									"userProperties": [],
+									"typeProperties": {
+										"pipeline": {
+											"referenceName": "PL_CHILD_UPD_WM",
+											"type": "PipelineReference"
+										},
+										"waitOnCompletion": true,
+										"parameters": {
+											"TableSchema": {
+												"value": "@pipeline().parameters.TableSchema",
+												"type": "Expression"
+											},
+											"TableName": {
+												"value": "@pipeline().parameters.TableName",
+												"type": "Expression"
+											},
+											"WatermarkColumn": {
+												"value": "@pipeline().parameters.WatermarkColumn",
+												"type": "Expression"
+											}
+										}
+									}
+								}
+							]
 						}
 					}
 				],
 				"policy": {
 					"elapsedTimeMetric": {}
 				},
-				"annotations": [],
-				"lastPublishTime": "2026-12-07T12:52:46Z"
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/datasets/DS_DELETE_ACT')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/PL_ENT_TGR')]",
-			"type": "Microsoft.DataFactory/factories/pipelines",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"activities": [
-					{
-						"name": "CPY_ENT_TGR",
-						"type": "Copy",
-						"dependsOn": [],
-						"policy": {
-							"timeout": "0.12:00:00",
-							"retry": 0,
-							"retryIntervalInSeconds": 30,
-							"secureOutput": false,
-							"secureInput": false
-						},
-						"userProperties": [],
-						"typeProperties": {
-							"source": {
-								"type": "DelimitedTextSource",
-								"storeSettings": {
-									"type": "AzureBlobFSReadSettings",
-									"recursive": true,
-									"wildcardFileName": "*",
-									"enablePartitionDiscovery": false
-								},
-								"formatSettings": {
-									"type": "DelimitedTextReadSettings"
-								}
-							},
-							"sink": {
-								"type": "ParquetSink",
-								"storeSettings": {
-									"type": "AzureBlobFSWriteSettings"
-								},
-								"formatSettings": {
-									"type": "ParquetWriteSettings"
-								}
-							},
-							"enableStaging": false,
-							"translator": {
-								"type": "TabularTranslator",
-								"typeConversion": true,
-								"typeConversionSettings": {
-									"allowDataTruncation": true,
-									"treatBooleanAsNumber": false
-								}
-							}
-						},
-						"inputs": [
-							{
-								"referenceName": "DS_ENT_TGR_SRC",
-								"type": "DatasetReference",
-								"parameters": {}
-							}
-						],
-						"outputs": [
-							{
-								"referenceName": "DS_ENT_TGR_SINK",
-								"type": "DatasetReference",
-								"parameters": {}
-							}
-						]
+				"parameters": {
+					"TableSchema": {
+						"type": "string"
+					},
+					"TableName": {
+						"type": "string"
+					},
+					"WatermarkColumn": {
+						"type": "string"
+					},
+					"LastLoadValue": {
+						"type": "string"
 					}
-				],
-				"policy": {
-					"elapsedTimeMetric": {}
 				},
 				"annotations": []
 			},
 			"dependsOn": [
-				"[concat(variables('factoryId'), '/datasets/DS_ENT_TGR_SRC')]",
-				"[concat(variables('factoryId'), '/datasets/DS_ENT_TGR_SINK')]"
+				"[concat(variables('factoryId'), '/datasets/DS_LKP_MAX_VAL')]",
+				"[concat(variables('factoryId'), '/datasets/DS_SQL_PARQ_SINK')]",
+				"[concat(variables('factoryId'), '/pipelines/PL_CHILD_UPD_WM')]"
 			]
 		},
 		{
-			"name": "[concat(parameters('factoryName'), '/PL_RESTAPI_TO_PARQ')]",
+			"name": "[concat(parameters('factoryName'), '/PL_CHILD_UPD_WM')]",
 			"type": "Microsoft.DataFactory/factories/pipelines",
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"activities": [
 					{
-						"name": "CPY_RESTAPI_TO_PARQ",
-						"type": "Copy",
-						"dependsOn": [],
-						"policy": {
-							"timeout": "0.12:00:00",
-							"retry": 0,
-							"retryIntervalInSeconds": 30,
-							"secureOutput": false,
-							"secureInput": false
-						},
-						"userProperties": [],
-						"typeProperties": {
-							"source": {
-								"type": "RestSource",
-								"httpRequestTimeout": "00:01:40",
-								"requestInterval": "00.00:00:00.010",
-								"requestMethod": "GET",
-								"paginationRules": {
-									"supportRFC5988": "true"
-								}
-							},
-							"sink": {
-								"type": "ParquetSink",
-								"storeSettings": {
-									"type": "AzureBlobFSWriteSettings"
-								},
-								"formatSettings": {
-									"type": "ParquetWriteSettings"
-								}
-							},
-							"enableStaging": false,
-							"translator": {
-								"type": "TabularTranslator",
-								"mappings": [
-									{
-										"source": {
-											"path": "$['id']"
-										},
-										"sink": {
-											"name": "id"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Sku']"
-										},
-										"sink": {
-											"name": "Sku"
-										}
-									},
-									{
-										"source": {
-											"path": "$['TP 1']"
-										},
-										"sink": {
-											"name": "TP1"
-										}
-									},
-									{
-										"source": {
-											"path": "$['TP 2']"
-										},
-										"sink": {
-											"name": "TP2"
-										}
-									},
-									{
-										"source": {
-											"path": "$['index']"
-										},
-										"sink": {
-											"name": "index"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Weight']"
-										},
-										"sink": {
-											"name": "Weight"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Catalog']"
-										},
-										"sink": {
-											"name": "Catalog"
-										}
-									},
-									{
-										"source": {
-											"path": "$['MRP Old']"
-										},
-										"sink": {
-											"name": "MRPOld"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Ajio MRP']"
-										},
-										"sink": {
-											"name": "AjioMRP"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Category']"
-										},
-										"sink": {
-											"name": "Category"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Style Id']"
-										},
-										"sink": {
-											"name": "StyleId"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Paytm MRP']"
-										},
-										"sink": {
-											"name": "PaytmMRP"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Amazon MRP']"
-										},
-										"sink": {
-											"name": "AmazonMRP"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Myntra MRP']"
-										},
-										"sink": {
-											"name": "MyntraMRP"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Flipkart MRP']"
-										},
-										"sink": {
-											"name": "FlipkartMRP"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Limeroad MRP']"
-										},
-										"sink": {
-											"name": "LimeroadMRP"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Snapdeal MRP']"
-										},
-										"sink": {
-											"name": "SnapdealMRP"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Final MRP Old']"
-										},
-										"sink": {
-											"name": "FinalMRPOld"
-										}
-									},
-									{
-										"source": {
-											"path": "$['Amazon FBA MRP']"
-										},
-										"sink": {
-											"name": "AmazonFBAMRP"
-										}
-									}
-								]
-							}
-						},
-						"inputs": [
-							{
-								"referenceName": "DS_RESTAPI_SOURCE",
-								"type": "DatasetReference",
-								"parameters": {}
-							}
-						],
-						"outputs": [
-							{
-								"referenceName": "DS_RESTAPI_SINK",
-								"type": "DatasetReference",
-								"parameters": {}
-							}
-						]
-					}
-				],
-				"policy": {
-					"elapsedTimeMetric": {}
-				},
-				"annotations": [],
-				"lastPublishTime": "2026-12-07T12:52:46Z"
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/datasets/DS_RESTAPI_SOURCE')]",
-				"[concat(variables('factoryId'), '/datasets/DS_RESTAPI_SINK')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/PL_SCH_TRIGGER_CPY')]",
-			"type": "Microsoft.DataFactory/factories/pipelines",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"activities": [
-					{
-						"name": "CPY_SCH_TGR",
-						"type": "Copy",
-						"dependsOn": [],
-						"policy": {
-							"timeout": "0.12:00:00",
-							"retry": 0,
-							"retryIntervalInSeconds": 30,
-							"secureOutput": false,
-							"secureInput": false
-						},
-						"userProperties": [],
-						"typeProperties": {
-							"source": {
-								"type": "DelimitedTextSource",
-								"storeSettings": {
-									"type": "AzureBlobFSReadSettings",
-									"recursive": true,
-									"enablePartitionDiscovery": false
-								},
-								"formatSettings": {
-									"type": "DelimitedTextReadSettings"
-								}
-							},
-							"sink": {
-								"type": "ParquetSink",
-								"storeSettings": {
-									"type": "AzureBlobFSWriteSettings"
-								},
-								"formatSettings": {
-									"type": "ParquetWriteSettings"
-								}
-							},
-							"enableStaging": false,
-							"translator": {
-								"type": "TabularTranslator",
-								"typeConversion": true,
-								"typeConversionSettings": {
-									"allowDataTruncation": true,
-									"treatBooleanAsNumber": false
-								}
-							}
-						},
-						"inputs": [
-							{
-								"referenceName": "DS_SCH_TGR",
-								"type": "DatasetReference",
-								"parameters": {}
-							}
-						],
-						"outputs": [
-							{
-								"referenceName": "DS_SCH_TGR_SINK",
-								"type": "DatasetReference",
-								"parameters": {}
-							}
-						]
-					}
-				],
-				"policy": {
-					"elapsedTimeMetric": {}
-				},
-				"annotations": []
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/datasets/DS_SCH_TGR')]",
-				"[concat(variables('factoryId'), '/datasets/DS_SCH_TGR_SINK')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/PL_STOREDPROCEDURE')]",
-			"type": "Microsoft.DataFactory/factories/pipelines",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"activities": [
-					{
-						"name": "Stored_Procedure",
+						"name": "ST_UPD_WM",
 						"type": "SqlServerStoredProcedure",
 						"dependsOn": [],
 						"policy": {
@@ -704,24 +282,33 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"storedProcedureName": "dbo.InsertCustomer",
+							"storedProcedureName": "[[dbo].[UpdateWatermark]",
 							"storedProcedureParameters": {
-								"CustomerID": {
-									"value": "1",
-									"type": "Int32"
-								},
-								"FirstName": {
-									"value": "Sai",
+								"TableName": {
+									"value": {
+										"value": "@pipeline().parameters.TableName",
+										"type": "Expression"
+									},
 									"type": "String"
 								},
-								"LastName": {
-									"value": "P",
+								"TableSchema": {
+									"value": {
+										"value": "@pipeline().parameters.TableSchema",
+										"type": "Expression"
+									},
+									"type": "String"
+								},
+								"WatermarkColumn": {
+									"value": {
+										"value": "@pipeline().parameters.WatermarkColumn",
+										"type": "Expression"
+									},
 									"type": "String"
 								}
 							}
 						},
 						"linkedServiceName": {
-							"referenceName": "LS_STOREDPROCEDURE",
+							"referenceName": "LS_ONPrem_SQL",
 							"type": "LinkedServiceReference"
 						}
 					}
@@ -729,305 +316,232 @@
 				"policy": {
 					"elapsedTimeMetric": {}
 				},
-				"annotations": [],
-				"lastPublishTime": "2026-12-07T12:52:45Z"
+				"parameters": {
+					"TableSchema": {
+						"type": "string"
+					},
+					"TableName": {
+						"type": "string"
+					},
+					"WatermarkColumn": {
+						"type": "string"
+					}
+				},
+				"annotations": []
 			},
 			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/LS_STOREDPROCEDURE')]"
+				"[concat(variables('factoryId'), '/linkedServices/LS_ONPrem_SQL')]"
 			]
 		},
 		{
-			"name": "[concat(parameters('factoryName'), '/DS_DELETE_ACT')]",
+			"name": "[concat(parameters('factoryName'), '/PL_PARENT_ADFMIG')]",
+			"type": "Microsoft.DataFactory/factories/pipelines",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"activities": [
+					{
+						"name": "Lookup1",
+						"type": "Lookup",
+						"dependsOn": [],
+						"policy": {
+							"timeout": "0.12:00:00",
+							"retry": 0,
+							"retryIntervalInSeconds": 30,
+							"secureOutput": false,
+							"secureInput": false
+						},
+						"userProperties": [],
+						"typeProperties": {
+							"source": {
+								"type": "SqlServerSource",
+								"sqlReaderQuery": {
+									"value": "SELECT TableSchema, TableName, WatermarkColumn, LastLoadValue FROM dbo.ADF_Watermark_Table;",
+									"type": "Expression"
+								},
+								"queryTimeout": "02:00:00",
+								"partitionOption": "None"
+							},
+							"dataset": {
+								"referenceName": "DS_SQL_ONPREM",
+								"type": "DatasetReference",
+								"parameters": {}
+							},
+							"firstRowOnly": false
+						}
+					},
+					{
+						"name": "ForEach1",
+						"type": "ForEach",
+						"dependsOn": [
+							{
+								"activity": "Lookup1",
+								"dependencyConditions": [
+									"Succeeded"
+								]
+							}
+						],
+						"userProperties": [],
+						"typeProperties": {
+							"items": {
+								"value": "@activity('Lookup1').output.value",
+								"type": "Expression"
+							},
+							"activities": [
+								{
+									"name": "Execute Pipeline1",
+									"type": "ExecutePipeline",
+									"dependsOn": [],
+									"policy": {
+										"secureInput": false
+									},
+									"userProperties": [],
+									"typeProperties": {
+										"pipeline": {
+											"referenceName": "PL_CHILD_DATA_MIG",
+											"type": "PipelineReference"
+										},
+										"waitOnCompletion": true,
+										"parameters": {
+											"TableSchema": {
+												"value": "@item().TableSchema",
+												"type": "Expression"
+											},
+											"TableName": {
+												"value": "@item().TableName",
+												"type": "Expression"
+											},
+											"WatermarkColumn": {
+												"value": "@item().WatermarkColumn",
+												"type": "Expression"
+											},
+											"LastLoadValue": {
+												"value": "@item().LastLoadValue",
+												"type": "Expression"
+											}
+										}
+									}
+								}
+							]
+						}
+					}
+				],
+				"policy": {
+					"elapsedTimeMetric": {}
+				},
+				"annotations": []
+			},
+			"dependsOn": [
+				"[concat(variables('factoryId'), '/datasets/DS_SQL_ONPREM')]",
+				"[concat(variables('factoryId'), '/pipelines/PL_CHILD_DATA_MIG')]"
+			]
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/DS_LKP_MAX_VAL')]",
 			"type": "Microsoft.DataFactory/factories/datasets",
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"linkedServiceName": {
-					"referenceName": "LS_DELETE_ACT",
+					"referenceName": "LS_LKP_MAX_VAL",
 					"type": "LinkedServiceReference"
 				},
+				"parameters": {
+					"schemaname": {
+						"type": "string"
+					},
+					"tablename": {
+						"type": "string"
+					}
+				},
 				"annotations": [],
-				"type": "Binary",
+				"type": "SqlServerTable",
+				"schema": [],
 				"typeProperties": {
-					"location": {
-						"type": "AzureBlobFSLocation",
-						"fileName": "ww.parquet",
-						"folderPath": "csvrawfiles",
-						"fileSystem": "outfiles"
+					"schema": {
+						"value": "@dataset.schemaname",
+						"type": "Expression"
+					},
+					"table": {
+						"value": "@dataset.tablename",
+						"type": "Expression"
 					}
 				}
 			},
 			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/LS_DELETE_ACT')]"
+				"[concat(variables('factoryId'), '/linkedServices/LS_LKP_MAX_VAL')]"
 			]
 		},
 		{
-			"name": "[concat(parameters('factoryName'), '/DS_ENT_TGR_SINK')]",
+			"name": "[concat(parameters('factoryName'), '/DS_SQL_ONPREM')]",
 			"type": "Microsoft.DataFactory/factories/datasets",
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"linkedServiceName": {
-					"referenceName": "LS_ENT_TGR_SINK",
+					"referenceName": "DS_SQL_ONPREM",
 					"type": "LinkedServiceReference"
 				},
 				"annotations": [],
-				"type": "Parquet",
-				"typeProperties": {
-					"location": {
-						"type": "AzureBlobFSLocation",
-						"fileSystem": "triggeroutput"
-					},
-					"compressionCodec": "snappy"
-				},
-				"schema": []
+				"type": "SqlServerTable",
+				"schema": [],
+				"typeProperties": {}
 			},
 			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/LS_ENT_TGR_SINK')]"
+				"[concat(variables('factoryId'), '/linkedServices/DS_SQL_ONPREM')]"
 			]
 		},
 		{
-			"name": "[concat(parameters('factoryName'), '/DS_ENT_TGR_SRC')]",
+			"name": "[concat(parameters('factoryName'), '/DS_SQL_PARQ_SINK')]",
 			"type": "Microsoft.DataFactory/factories/datasets",
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"linkedServiceName": {
-					"referenceName": "LS_ENT_TGR_SRC",
-					"type": "LinkedServiceReference"
-				},
-				"annotations": [],
-				"type": "DelimitedText",
-				"typeProperties": {
-					"location": {
-						"type": "AzureBlobFSLocation",
-						"fileSystem": "triggerinputcontainer"
-					},
-					"columnDelimiter": ",",
-					"escapeChar": "\\",
-					"firstRowAsHeader": true,
-					"quoteChar": "\""
-				},
-				"schema": []
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/LS_ENT_TGR_SRC')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/DS_RESTAPI_SINK')]",
-			"type": "Microsoft.DataFactory/factories/datasets",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"linkedServiceName": {
-					"referenceName": "LS_RESTAPI_SINK",
-					"type": "LinkedServiceReference"
-				},
-				"annotations": [],
-				"type": "Parquet",
-				"typeProperties": {
-					"location": {
-						"type": "AzureBlobFSLocation",
-						"fileSystem": "jsonoutput"
-					},
-					"compressionCodec": "snappy"
-				},
-				"schema": []
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/LS_RESTAPI_SINK')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/DS_RESTAPI_SOURCE')]",
-			"type": "Microsoft.DataFactory/factories/datasets",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"linkedServiceName": {
-					"referenceName": "LS_RESTAPI_SOURCE",
-					"type": "LinkedServiceReference"
-				},
-				"annotations": [],
-				"type": "RestResource",
-				"typeProperties": {},
-				"schema": []
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/LS_RESTAPI_SOURCE')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/DS_SCH_TGR')]",
-			"type": "Microsoft.DataFactory/factories/datasets",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"linkedServiceName": {
-					"referenceName": "LS_SCH_TGR",
-					"type": "LinkedServiceReference"
-				},
-				"annotations": [],
-				"type": "DelimitedText",
-				"typeProperties": {
-					"location": {
-						"type": "AzureBlobFSLocation",
-						"fileName": "ww.csv",
-						"fileSystem": "inputfiles"
-					},
-					"columnDelimiter": ",",
-					"escapeChar": "\\",
-					"firstRowAsHeader": true,
-					"quoteChar": "\""
-				},
-				"schema": [
-					{
-						"name": "SIC_Code",
-						"type": "String"
-					},
-					{
-						"name": "Description",
-						"type": "String"
-					}
-				]
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/LS_SCH_TGR')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/DS_SCH_TGR_SINK')]",
-			"type": "Microsoft.DataFactory/factories/datasets",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"linkedServiceName": {
-					"referenceName": "LS_SCH_TGR_SINK",
-					"type": "LinkedServiceReference"
-				},
-				"annotations": [],
-				"type": "Parquet",
-				"typeProperties": {
-					"location": {
-						"type": "AzureBlobFSLocation",
-						"folderPath": "csvrawfiles",
-						"fileSystem": "outfiles"
-					},
-					"compressionCodec": "snappy"
-				},
-				"schema": [
-					{
-						"name": "SIC_Code",
-						"type": "UTF8"
-					},
-					{
-						"name": "Description",
-						"type": "UTF8"
-					}
-				]
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/LS_SCH_TGR_SINK')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/DS_Sink_Parquet_Param')]",
-			"type": "Microsoft.DataFactory/factories/datasets",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"linkedServiceName": {
-					"referenceName": "LS_ADLS_PARQ",
+					"referenceName": "DS_SQL_PARQ_SINK",
 					"type": "LinkedServiceReference"
 				},
 				"parameters": {
-					"pFolderName": {
-						"type": "string",
-						"defaultValue": "csvrawfiles"
+					"Table_name": {
+						"type": "string"
 					}
 				},
 				"annotations": [],
 				"type": "Parquet",
-				"typeProperties": {
-					"location": {
-						"type": "AzureBlobFSLocation",
-						"folderPath": {
-							"value": "@dataset().pFolderName",
-							"type": "Expression"
-						},
-						"fileSystem": "outfiles"
-					},
-					"compressionCodec": "snappy"
-				},
-				"schema": []
-			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/LS_ADLS_PARQ')]"
-			]
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/DS_Source_CSV_Param')]",
-			"type": "Microsoft.DataFactory/factories/datasets",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"linkedServiceName": {
-					"referenceName": "LS_ADLS_CSV",
-					"type": "LinkedServiceReference"
-				},
-				"parameters": {
-					"pFolderName": {
-						"type": "string",
-						"defaultValue": "inputfiles"
-					},
-					"pFileName": {
-						"type": "string",
-						"defaultValue": "*.csv"
-					}
-				},
-				"annotations": [],
-				"type": "DelimitedText",
 				"typeProperties": {
 					"location": {
 						"type": "AzureBlobFSLocation",
 						"fileName": {
-							"value": "@dataset().pFileName",
+							"value": "@concat(dataset().Table_Name,'_',formatDateTime(utcNow(),'yyyyMMddHHmmss'),'.parquet')",
 							"type": "Expression"
 						},
-						"fileSystem": {
-							"value": "@dataset().pFolderName",
+						"folderPath": {
+							"value": "@concat(dataset().Table_Name,'/',formatDateTime(utcNow(),'yyyy/MM/dd'))",
 							"type": "Expression"
-						}
+						},
+						"fileSystem": "adfmigprojop"
 					},
-					"columnDelimiter": ",",
-					"escapeChar": "\\",
-					"firstRowAsHeader": true,
-					"quoteChar": "\""
+					"compressionCodec": "snappy"
 				},
-				"schema": [
-					{
-						"name": "SIC_Code",
-						"type": "String"
-					},
-					{
-						"name": "Description",
-						"type": "String"
-					}
-				]
+				"schema": []
 			},
 			"dependsOn": [
-				"[concat(variables('factoryId'), '/linkedServices/LS_ADLS_CSV')]"
+				"[concat(variables('factoryId'), '/linkedServices/DS_SQL_PARQ_SINK')]"
 			]
 		},
 		{
-			"name": "[concat(parameters('factoryName'), '/DS_SQLSERVER_SOURCE')]",
+			"name": "[concat(parameters('factoryName'), '/DS_SQL_ONPREM')]",
 			"type": "Microsoft.DataFactory/factories/linkedServices",
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"annotations": [],
 				"type": "SqlServer",
 				"typeProperties": {
-					"server": "[parameters('DS_SQLSERVER_SOURCE_properties_typeProperties_server')]",
-					"database": "[parameters('DS_SQLSERVER_SOURCE_properties_typeProperties_database')]",
+					"server": "[parameters('DS_SQL_ONPREM_properties_typeProperties_server')]",
+					"database": "[parameters('DS_SQL_ONPREM_properties_typeProperties_database')]",
 					"encrypt": "optional",
 					"trustServerCertificate": false,
 					"authenticationType": "SQL",
-					"userName": "[parameters('DS_SQLSERVER_SOURCE_properties_typeProperties_userName')]",
+					"userName": "[parameters('DS_SQL_ONPREM_properties_typeProperties_userName')]",
 					"password": {
 						"type": "SecureString",
-						"value": "[parameters('DS_SQLSERVER_SOURCE_password')]"
+						"value": "[parameters('DS_SQL_ONPREM_password')]"
 					}
 				},
 				"connectVia": {
@@ -1040,141 +554,39 @@
 			]
 		},
 		{
-			"name": "[concat(parameters('factoryName'), '/LS_ADLS_CSV')]",
+			"name": "[concat(parameters('factoryName'), '/DS_SQL_PARQ_SINK')]",
 			"type": "Microsoft.DataFactory/factories/linkedServices",
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"annotations": [],
 				"type": "AzureBlobFS",
 				"typeProperties": {
-					"url": "[parameters('LS_ADLS_CSV_properties_typeProperties_url')]",
+					"url": "[parameters('DS_SQL_PARQ_SINK_properties_typeProperties_url')]",
 					"accountKey": {
 						"type": "SecureString",
-						"value": "[parameters('LS_ADLS_CSV_accountKey')]"
+						"value": "[parameters('DS_SQL_PARQ_SINK_accountKey')]"
 					}
 				}
 			},
 			"dependsOn": []
 		},
 		{
-			"name": "[concat(parameters('factoryName'), '/LS_ADLS_PARQ')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('LS_ADLS_PARQ_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('LS_ADLS_PARQ_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_DELETE_ACT')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('LS_DELETE_ACT_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('LS_DELETE_ACT_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_ENT_TGR_SINK')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('LS_ENT_TGR_SINK_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('LS_ENT_TGR_SINK_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_ENT_TGR_SRC')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('LS_ENT_TGR_SRC_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('LS_ENT_TGR_SRC_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_GETMETADATA_PARQ')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('LS_GETMETADATA_PARQ_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('LS_GETMETADATA_PARQ_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_LKP_SOURCE_11')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('LS_LKP_SOURCE_11_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('LS_LKP_SOURCE_11_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_LKP_SQLSERVER')]",
+			"name": "[concat(parameters('factoryName'), '/LS_LKP_MAX_VAL')]",
 			"type": "Microsoft.DataFactory/factories/linkedServices",
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"annotations": [],
 				"type": "SqlServer",
 				"typeProperties": {
-					"server": "[parameters('LS_LKP_SQLSERVER_properties_typeProperties_server')]",
-					"database": "[parameters('LS_LKP_SQLSERVER_properties_typeProperties_database')]",
+					"server": "[parameters('LS_LKP_MAX_VAL_properties_typeProperties_server')]",
+					"database": "[parameters('LS_LKP_MAX_VAL_properties_typeProperties_database')]",
 					"encrypt": "optional",
 					"trustServerCertificate": false,
 					"authenticationType": "SQL",
-					"userName": "[parameters('LS_LKP_SQLSERVER_properties_typeProperties_userName')]",
+					"userName": "[parameters('LS_LKP_MAX_VAL_properties_typeProperties_userName')]",
 					"password": {
 						"type": "SecureString",
-						"value": "[parameters('LS_LKP_SQLSERVER_password')]"
+						"value": "[parameters('LS_LKP_MAX_VAL_password')]"
 					}
 				},
 				"connectVia": {
@@ -1187,122 +599,22 @@
 			]
 		},
 		{
-			"name": "[concat(parameters('factoryName'), '/LS_LKP_Source')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('LS_LKP_Source_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('LS_LKP_Source_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_RESTAPI_SINK')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('LS_RESTAPI_SINK_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('LS_RESTAPI_SINK_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_RESTAPI_SOURCE')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "RestService",
-				"typeProperties": {
-					"url": "[parameters('LS_RESTAPI_SOURCE_properties_typeProperties_url')]",
-					"enableServerCertificateValidation": true,
-					"authenticationType": "Anonymous"
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_SCH_TGR')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('LS_SCH_TGR_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('LS_SCH_TGR_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_SCH_TGR_SINK')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('LS_SCH_TGR_SINK_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('LS_SCH_TGR_SINK_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_SQLSERVER_SINK')]",
-			"type": "Microsoft.DataFactory/factories/linkedServices",
-			"apiVersion": "2018-06-01",
-			"properties": {
-				"annotations": [],
-				"type": "AzureBlobFS",
-				"typeProperties": {
-					"url": "[parameters('LS_SQLSERVER_SINK_properties_typeProperties_url')]",
-					"accountKey": {
-						"type": "SecureString",
-						"value": "[parameters('LS_SQLSERVER_SINK_accountKey')]"
-					}
-				}
-			},
-			"dependsOn": []
-		},
-		{
-			"name": "[concat(parameters('factoryName'), '/LS_STOREDPROCEDURE')]",
+			"name": "[concat(parameters('factoryName'), '/LS_ONPrem_SQL')]",
 			"type": "Microsoft.DataFactory/factories/linkedServices",
 			"apiVersion": "2018-06-01",
 			"properties": {
 				"annotations": [],
 				"type": "SqlServer",
 				"typeProperties": {
-					"server": "[parameters('LS_STOREDPROCEDURE_properties_typeProperties_server')]",
-					"database": "[parameters('LS_STOREDPROCEDURE_properties_typeProperties_database')]",
+					"server": "[parameters('LS_ONPrem_SQL_properties_typeProperties_server')]",
+					"database": "[parameters('LS_ONPrem_SQL_properties_typeProperties_database')]",
 					"encrypt": "optional",
 					"trustServerCertificate": false,
 					"authenticationType": "SQL",
-					"userName": "[parameters('LS_STOREDPROCEDURE_properties_typeProperties_userName')]",
+					"userName": "[parameters('LS_ONPrem_SQL_properties_typeProperties_userName')]",
 					"password": {
 						"type": "SecureString",
-						"value": "[parameters('LS_STOREDPROCEDURE_password')]"
+						"value": "[parameters('LS_ONPrem_SQL_password')]"
 					}
 				},
 				"connectVia": {
