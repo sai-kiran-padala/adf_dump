@@ -657,8 +657,9 @@
 					"recurrence": {
 						"frequency": "Day",
 						"interval": 15,
-						"startTime": "2026-12-11T23:18:00",
-						"timeZone": "India Standard Time"
+						"startTime": "2026-12-10T23:30:00",
+						"timeZone": "India Standard Time",
+						"schedule": {}
 					}
 				}
 			},
