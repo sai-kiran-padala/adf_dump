@@ -1,0 +1,21 @@
+{
+	"name": "DS_SQL_ONPREM",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "LAPTOP-V6NUBG6M\\SQLEXPRESS",
+			"database": "adfmigration",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "saiadf",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIxY2E1ZTcxZS01YTZmLTRiY2MtYjdjOS1kMmQyZDAzYTRmMTgiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "selfhostedIntegrationRuntimeforSQL",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
