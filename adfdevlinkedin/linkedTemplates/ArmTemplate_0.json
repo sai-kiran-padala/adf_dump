@@ -655,10 +655,11 @@
 				"type": "ScheduleTrigger",
 				"typeProperties": {
 					"recurrence": {
-						"frequency": "Minute",
+						"frequency": "Day",
 						"interval": 15,
-						"startTime": "2026-12-11T23:05:00",
-						"timeZone": "India Standard Time"
+						"startTime": "2026-12-11T23:18:00",
+						"timeZone": "India Standard Time",
+						"schedule": {}
 					}
 				}
 			},
